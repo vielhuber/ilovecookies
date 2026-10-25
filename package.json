@@ -1,6 +1,6 @@
 {
   "name": "ilovecookies",
-  "version": "1.1.4",
+  "version": "1.1.5",
   "main": "ilovecookies.js",
   "files": [
     "ilovecookies.js",
@@ -11,7 +11,7 @@
   "author": "David Vielhuber <david@vielhuber.de>",
   "license": "MIT",
   "devDependencies": {
-    "vite": "^8.3.0"
+    "vite": "^8.3.5"
   },
   "module": "_build/ilovecookies.mjs",
   "exports": {
